@@ -1,0 +1,11 @@
+type Tag = ["Finalizada","En progreso","Nueva"];
+type Content = {
+  tag: Tag;
+  name: string;
+  description: string;
+}
+interface Card {
+  id: number;
+  description: string;
+  content: Content;
+}
