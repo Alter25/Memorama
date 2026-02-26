@@ -4,7 +4,7 @@ type Content = {
   name: string;
   description: string;
 }
-interface Card {
+interface Task { 
   id: number;
   description: string;
   content: Content;
